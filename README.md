@@ -32,6 +32,11 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
+To open the app from another device on the same local network, find this
+computer's IPv4 address with `ipconfig` and visit
+`http://<IPv4-address>:3000` (for example, `http://192.168.1.25:3000`).
+If Windows Firewall prompts, allow Node.js on private networks.
+
 ## Project Structure
 
 ```text

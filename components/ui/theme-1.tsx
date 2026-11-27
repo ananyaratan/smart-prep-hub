@@ -171,8 +171,9 @@ export function ShaderBackground({ className }: { className?: string }) {
     if (pendingRelease !== undefined) window.clearTimeout(pendingRelease);
     pendingContextReleases.delete(canvas);
 
-    const gl = canvas.getContext("webgl", { antialias: false });
-    if (!gl) return;
+    const glContext = canvas.getContext("webgl", { antialias: false });
+    if (!glContext) return;
+    const gl = glContext;
 
     const compile = (type: number, src: string) => {
       const s = gl.createShader(type)!;
